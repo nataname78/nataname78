@@ -9,7 +9,7 @@ M2 IA & Data Science (aivancity). Recherche un CDI, un CDD ou une mission, en Î
 
 | Projet | Ce que c'est | Ce qui a été mesuré |
 |---|---|---|
-| [docsense](https://github.com/nataname78/docsense) | Agent d'analyse documentaire : RAG hybride (BM25 + FAISS + RRF + reranking), ReAct, contrôle anti-hallucination | Évaluation sur 5 métriques de type RAGAS ; fidélité encore faible (0,51), documentée |
+| [docsense](https://github.com/nataname78/docsense) | Agent d'analyse documentaire : RAG hybride (BM25 + FAISS + RRF + reranking), ReAct, contrôle anti-hallucination | 50 questions : 37/37 réponses justes, 13/13 refus (rapport d'exemple de 2 pages) ; ancienne éval sur 12 questions : fidélité 0,51, documentée |
 | [food-security-agent](https://github.com/nataname78/food-security-agent) | Agent d'alerte précoce d'insécurité alimentaire, serveur MCP, garde-fous | 5 tests d'injection de prompt, coûts et latence mesurés |
 | [ids-xai-pfe](https://github.com/nataname78/ids-xai-pfe) | Détection d'intrusion explicable (XGBoost, FT-Transformer, SHAP, LIME) | Test de fuite de données et généralisation sur un second jeu |
 | [yc-name-recall](https://github.com/nataname78/yc-name-recall) | Audit de mémorisation de LLM (ablation d'identité) | Effet mesuré : −0,027 |
